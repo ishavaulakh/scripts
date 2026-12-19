@@ -16,6 +16,8 @@ upgradeos(){
 echo Upgrading operating system before install.
 sudo apt update -y && sudo apt upgrade -y
 sudo apt install -y zip unzip
+sudo timedatectl set-timezone Asia/Kolkata
+
 }
 
 ##install postgres
